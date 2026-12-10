@@ -134,5 +134,20 @@ footer{border-top:1px solid var(--line);padding:26px 0 110px;color:var(--muted);
   <span class="txt">المصرفي أم اللاعب؟ — اختار دورك</span>
   <a class="btn small" href="https://www.cpagrip.com/show.php?l=0&u=1515345&id=75755">ابدأ دلوقتي</a>
 </div>
+
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var camp = q.get('utm_campaign') || 'direct';
+  var src = q.get('utm_source') || 'site';
+  var sub = camp + '-' + src;
+  document.querySelectorAll('a[href*="cpagrip.com/show.php"], a[href*="tundrafile.com"]').forEach(function(a){
+    var u = new URL(a.href);
+    u.searchParams.set('tracking', sub);
+    u.searchParams.set('subid', sub);
+    a.href = u.toString();
+  });
+})();
+</script>
 </body>
 </html>
