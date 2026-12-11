@@ -275,6 +275,21 @@ body>section:nth-of-type(5) .sec-head{display:none}
   .disclosure{padding:8px 11px}
   .legal{display:none}
 }
+
+/* one-page v5: horizontal cards fit short rows */
+.card{display:flex;flex-direction:row}
+.card .img{flex:0 0 38%;min-height:0!important}
+.card .img img{height:100%;width:100%;object-fit:cover}
+.card .body{flex:1;display:flex;flex-direction:column;justify-content:center;padding:8px 12px}
+.card .desc{-webkit-line-clamp:2}
+.grid .card:last-child{flex-direction:column;justify-content:center}
+@media(max-width:760px){
+  .card .img{flex-basis:34%}
+  .card h3{font-size:11.5px}
+  .go{font-size:10.5px;padding:4px 8px}
+  .grid .card:last-child h3{font-size:12px}
+  .grid .card:last-child .desc{display:none}
+}
 </style>
 </head>
 <body>
