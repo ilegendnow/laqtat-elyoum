@@ -128,6 +128,16 @@ footer .brand{font-weight:900;font-size:13px}
   .card .ph .txt span{display:none}
   .card h3{line-height:1.45}
 }
+
+/* US offers strip */
+.us-strip{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:10px 12px}
+.us-strip .us-title{font-size:13px;font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.us-strip .us-title .chip2{background:var(--gold);color:#fff;font-size:10px;font-weight:900;padding:3px 9px;border-radius:20px}
+.us-tiles{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.us-tiles::-webkit-scrollbar{display:none}
+.us-tile{flex:0 0 auto;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:12px;font-weight:800;white-space:nowrap}
+.us-tile b{color:var(--gold-d)}
+@media(max-width:760px){.us-strip{padding:8px 10px}.us-tile{font-size:11px;padding:7px 10px}}
 </style>
 </head>
 <body>
@@ -170,11 +180,11 @@ footer .brand{font-weight:900;font-size:13px}
     </article>
 
     <article class="card">
-      <div class="ph"><img src="assets/hero-football.webp" alt="سجّل هدفين — ادخل السحب"></div>
+      <div class="ph" style="background:linear-gradient(135deg,#7c2d12,#9a3412);display:grid;place-items:center"><span style="font-size:26px;font-weight:900;color:#fff">قطر</span></div>
       <div class="bd">
-        <h3>سجّل هدفين</h3>
-        <p>ادخل السحب على العرض بخطوات بسيطة من تليفونك. الفائز بيتحدد بالسحب حسب شروط العرض.</p>
-        <div class="row"><span class="kind">تسجيل بسيط · موبايل</span><a class="go" href="sweepstakes.html">ادخل السحب ←</a></div>
+        <h3>شارك واحصل على مكافآت</h3>
+        <p>شارك من موبايلك ومكافآت بتتسجل حسب شروط العرض والمشاركات المتاحة.</p>
+        <div class="row"><span class="kind">قطر · موبايل</span><a class="go" href="qa-rewards.html">ابدأ ←</a></div>
       </div>
     </article>
 
@@ -195,6 +205,20 @@ footer .brand{font-weight:900;font-size:13px}
         <div class="row"><span class="kind">أندرويد · إدخال بيانات</span><a class="go" href="banker.html">ابدأ ←</a></div>
       </div>
     </article>
+  </section>
+
+
+  <section class="us-strip" dir="ltr">
+    <div class="us-title"><span class="chip2">USA</span> Today's US offers</div>
+    <div class="us-tiles">
+      <a class="us-tile" href="us-nike.html">Nike <b>$100</b></a>
+      <a class="us-tile" href="us-cashapp.html">CashApp <b>$750</b></a>
+      <a class="us-tile" href="us-gta6.html">Win <b>GTA 6</b></a>
+      <a class="us-tile" href="us-stanley.html">Free <b>Stanley Cup</b></a>
+      <a class="us-tile" href="us-apps.html">Get paid to <b>try apps</b></a>
+      <a class="us-tile" href="us-vpn.html">Free <b>VPN trial</b></a>
+      <a class="us-tile" href="us-experian.html">Cancel subscriptions</a>
+    </div>
   </section>
 
   <section class="bottom">
