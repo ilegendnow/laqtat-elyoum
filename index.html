@@ -307,6 +307,51 @@ body>section:nth-of-type(5) .sec-head{display:none}
 }
 .grid .card:last-child{overflow:hidden}
 .grid .card:last-child .desc{-webkit-line-clamp:2}
+
+/* one-page v7: clean mobile rebuild */
+@media(max-width:760px){
+  body{display:flex!important;flex-direction:column;height:100dvh;overflow:hidden}
+  .topbar{flex:0 0 auto}
+  .hero{flex:0 0 auto;padding:8px 0 2px}
+  .hero .wrap{gap:6px}
+  .eyebrow{display:none}
+  h1{font-size:20px;line-height:1.4}
+  .hero p.sub{display:none}
+  #deal{flex:0 0 auto;padding:6px 0 2px}
+  #deal .sec-head{margin-bottom:6px}
+  .feature{display:flex!important;flex-direction:row;flex:none}
+  .feature .img{flex:0 0 38%;min-height:0!important}
+  .feature .img img{height:100%;width:100%;object-fit:cover}
+  .feature .body{flex:1;padding:9px 11px}
+  .feature h3{font-size:14px;line-height:1.45}
+  .feature .desc,.feature .meta,.feature .note{display:none}
+  #offers{flex:1 1 auto;min-height:0;padding:4px 0 2px;display:flex;flex-direction:column}
+  #offers .wrap{height:100%;display:flex;flex-direction:column;padding:0 12px}
+  #offers .sec-head{margin-bottom:6px}
+  .grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:8px}
+  .card{display:flex!important;flex-direction:column;min-height:0;overflow:hidden;border-radius:14px}
+  .card .img{flex:0 0 42%;min-height:0!important;position:relative}
+  .card .img img{height:100%;width:100%;object-fit:cover}
+  .card .body{flex:1;padding:7px 9px;display:flex;flex-direction:column;justify-content:center;gap:3px}
+  .card h3{font-size:12px;line-height:1.4;margin:0}
+  .card .desc{display:none}
+  .card .row{flex-direction:row;align-items:center;justify-content:space-between;margin:0}
+  .kind{font-size:9px}
+  .go{font-size:10.5px;padding:4px 9px;white-space:nowrap}
+  .tag{font-size:9px;padding:2px 7px}
+  .grid .card:last-child{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;padding:8px 12px!important}
+  .grid .card:last-child h3{font-size:12.5px}
+  .grid .card:last-child .desc{display:none}
+  #how{display:none}
+  body>section:nth-of-type(4){flex:0 0 auto;padding:4px 0}
+  body>section:nth-of-type(5){display:none}
+  .disclosure{padding:8px 11px}
+  .disclosure h3{font-size:12px}
+  .disclosure p{font-size:10px;line-height:1.55;-webkit-line-clamp:2}
+  footer{flex:0 0 auto;padding:4px 0}
+  .foot .logo{margin:0!important}
+  .legal{display:none}
+}
 </style>
 </head>
 <body>
