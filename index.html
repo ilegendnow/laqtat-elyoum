@@ -370,6 +370,27 @@ body>section:nth-of-type(5) .sec-head{display:none}
   .disclosure p{-webkit-line-clamp:2;font-size:9.5px}
   footer .foot{padding:0}
 }
+
+/* one-page v10: fixed-height mobile cards (real-device fix) */
+@media(max-width:760px){
+  body{display:block!important;height:100dvh;overflow:hidden}
+  .hero{padding:4px 0 0}
+  h1{font-size:18px}
+  #deal{padding:4px 0 0}
+  .feature .img{flex-basis:34%}
+  .feature .img img{height:76px}
+  .feature .body{padding:7px 10px}
+  #offers{height:auto;padding:4px 0 0}
+  #offers .wrap{height:auto}
+  .grid{display:grid;height:auto;grid-template-columns:1fr 1fr;grid-template-rows:none;gap:8px}
+  .card{min-height:98px;height:98px}
+  .card .img{flex:0 0 40%}
+  .card .body{padding:6px 8px}
+  .grid .card:last-child{height:44px;min-height:44px}
+  body>section:nth-of-type(4){padding:6px 0 0}
+  .disclosure{padding:7px 10px}
+  footer{padding:2px 0}
+}
 </style>
 </head>
 <body>
